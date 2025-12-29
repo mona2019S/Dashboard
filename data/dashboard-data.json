@@ -1,0 +1,101 @@
+{
+  "summary": {
+    "projects": 1625,
+    "budget": 234000,
+    "spent": 150240
+  },
+  "metrics": {
+    "cpi": {
+      "value": 1.08,
+      "status": "Efficient",
+      "color": "green",
+      "displayValue": "1.08"
+    },
+    "spi": {
+      "value": 1.03,
+      "status": "Near Plan",
+      "color": "yellow",
+      "displayValue": "1.03"
+    },
+    "eacVsBac": {
+      "value": 1.02,
+      "eacAmount": 2.5,
+      "bacAmount": 2.45,
+      "status": "Within Baseline",
+      "color": "yellow",
+      "displayValue": "1.02 vs 2.5M"
+    },
+    "vac": {
+      "value": -0.50,
+      "status": "Efficient",
+      "color": "green",
+      "displayValue": "-0.50"
+    },
+    "tcpi": {
+      "value": 1.16,
+      "status": "Higher Efficiency Needed",
+      "color": "red",
+      "displayValue": "1.16"
+    },
+    "scheduleVariance": {
+      "value": -2,
+      "unit": "weeks",
+      "status": "Overrun Risk",
+      "color": "red",
+      "displayValue": "-2 weeks"
+    }
+  },
+  "evmTrends": {
+    "labels": ["Oct 2024", "Nov 2024", "Dec 2024", "Jan 2025", "Feb 2025", "Mar 2025", "Apr 2025", "May 2025", "Jun 2025", "Jul 2025", "Aug 2025", "Sep 2025", "Oct 2025", "Nov 2025"],
+    "datasets": [
+      {
+        "label": "CPI (Actual)",
+        "data": [0.95, 0.97, 0.99, 1.01, 1.03, 1.05, 1.06, 1.07, 1.08, 1.09, 1.10, 1.11, 1.12, 1.13],
+        "borderColor": "#3b82f6",
+        "backgroundColor": "rgba(59, 130, 246, 0.1)",
+        "tension": 0.4
+      },
+      {
+        "label": "SPI (Actual)",
+        "data": [0.92, 0.94, 0.96, 0.98, 1.00, 1.01, 1.02, 1.03, 1.04, 1.05, 1.06, 1.07, 1.08, 1.09],
+        "borderColor": "#10b981",
+        "backgroundColor": "rgba(16, 185, 129, 0.1)",
+        "tension": 0.4
+      },
+      {
+        "label": "CPI (Forecast)",
+        "data": [null, null, null, null, null, null, null, null, null, 1.09, 1.10, 1.12, 1.13, 1.15],
+        "borderColor": "#3b82f6",
+        "backgroundColor": "rgba(59, 130, 246, 0.1)",
+        "borderDash": [5, 5],
+        "tension": 0.4
+      },
+      {
+        "label": "SPI (Forecast)",
+        "data": [null, null, null, null, null, null, null, null, null, 1.05, 1.07, 1.09, 1.11, 1.13],
+        "borderColor": "#10b981",
+        "backgroundColor": "rgba(16, 185, 129, 0.1)",
+        "borderDash": [5, 5],
+        "tension": 0.4
+      }
+    ]
+  },
+  "healthSummary": {
+    "title": "Portfolio Health Summary",
+    "content": "Overall portfolio is performing well on KPIs. CPI is stable and in green while SPI is stable but needs attention. EAC is in green in both KPI and cost variance. TCPI is stable but needs attention."
+  },
+  "actionItems": [
+    {
+      "text": "Review near future projects to improve schedule performance including project review for portfolio and milestones",
+      "priority": "high"
+    },
+    {
+      "text": "Evaluate and address milestone for Lean as result Variance was determined to have more projects in the red",
+      "priority": "medium"
+    },
+    {
+      "text": "Identify at risk projects and report to executives",
+      "priority": "high"
+    }
+  ]
+}
